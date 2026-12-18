@@ -1,41 +1,43 @@
-# Gaming Manuel - Bitirme Projesi
+# Gaming Manuel — Capstone Project
 
-Oyun platformları (Steam, PlayStation, Xbox) üzerinden toplanan verilerin uçtan uca analizi.
+> 🇹🇷 Bu doküman Türkçe de mevcut: [README.tr.md](README.tr.md)
 
-## Proje Mimarisi
+End-to-end analysis of data collected from gaming platforms (Steam, PlayStation, Xbox).
 
-| Katman | Araç | Amaç |
+## Project architecture
+
+| Layer | Tool | Purpose |
 |--------|------|------|
-| Veri Toplama | Fivetran / Zapier | Otomasyon & entegrasyon |
-| Temizleme & Analiz | Python (Pandas, SciPy, Scikit-learn) | EDA, hipotez testi, ML |
-| Veri Ambarı | BigQuery | Büyük veri sorguları |
-| Dönüşüm | dbt | Modelleme & dokümantasyon |
-| Versiyon Kontrolü | GitHub | Kod yönetimi & iş birliği |
-| Raporlama | Looker Studio & Power BI | Dashboard & görselleştirme |
+| Data collection | Fivetran / Zapier | Automation & integration |
+| Cleaning & analysis | Python (Pandas, SciPy, Scikit-learn) | EDA, hypothesis testing, ML |
+| Data warehouse | BigQuery | Big-data queries |
+| Transformation | dbt | Modelling & documentation |
+| Version control | GitHub | Code management & collaboration |
+| Reporting | Looker Studio & Power BI | Dashboards & visualisation |
 
-## Klasör Yapısı
+## Folder structure
 
 ```
 Gaming Manuel/
 ├── data/
-│   ├── raw/          # Ham veri (git'e dahil değil)
-│   └── processed/    # Temizlenmiş veri
-├── notebooks/        # Jupyter notebook'lar (EDA, ML)
-├── src/              # Python scriptleri
-├── dbt/              # dbt modelleri
-├── dashboards/       # Dashboard dışa aktarımları
-└── docs/             # Proje dokümantasyonu
+│   ├── raw/          # Raw data (not committed to git)
+│   └── processed/    # Cleaned data
+├── notebooks/        # Jupyter notebooks (EDA, ML)
+├── src/              # Python scripts
+├── dbt/              # dbt models
+├── dashboards/       # Dashboard exports
+└── docs/             # Project documentation
 ```
 
-## Veri Seti
+## Dataset
 
-Steam, PlayStation ve Xbox platformlarından toplanan ~60GB oyun verisi:
-- Oyuncu aktivitesi ve davranışları
-- Oyun popülerliği ve sıralamaları
-- Fiyat değişimleri ve trendler
-- Tarihsel veriler
+Roughly 60 GB of gaming data collected from the Steam, PlayStation and Xbox platforms:
+- Player activity and behaviour
+- Game popularity and rankings
+- Price changes and trends
+- Historical data
 
-## Kurulum
+## Setup
 
 ```bash
 python -m venv venv
